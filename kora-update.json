@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "2.3.1",
-  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.3.1.apk",
-  "notes": "Fixed Namaz missed counter to start counting from today instead of 30 days back. Zero data loss."
+  "versionCode": 7,
+  "versionName": "2.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.4.0.apk",
+  "notes": "Dedicated NoFap tab with manual Clean/Failed logging, full history & 365-day heatmap, plus expanded David Goggins, Khalid ibn al-Walid (RA), Imam Abu Hanifa (RH), and Prophet Muhammad (SAW) quotes. Zero data loss."
 }
