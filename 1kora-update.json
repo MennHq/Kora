@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "2.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.4.0.apk",
-  "notes": "Dedicated NoFap tab with manual Clean/Failed logging, full history & 365-day heatmap, plus expanded David Goggins, Khalid ibn al-Walid (RA), Imam Abu Hanifa (RH), and Prophet Muhammad (SAW) quotes. Zero data loss."
+  "versionCode": 8,
+  "versionName": "2.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.5.0.apk",
+  "notes": "Interactive Groq AI Coach (add/complete/delete habits, log Namaz & NoFap, manage tasks, themes, reminders & limits). Zero data loss."
 }
