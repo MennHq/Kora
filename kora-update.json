@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2.5.2",
-  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.5.2.apk",
-  "notes": "Auto background OTA download (even before install permission), live progress bar, auto-prompt installer, and 1-tap Install banner on Today. Zero data loss."
+  "versionCode": 11,
+  "versionName": "2.6.0",
+  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.6.0.apk",
+  "notes": "Pattern lock password, Kora's own in-app Camera Face Recognition (with Name enrollment), and personalized Hey <Name> lock screen. Zero data loss."
 }
