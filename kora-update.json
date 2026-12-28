@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "2.5.0",
-  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.5.0.apk",
-  "notes": "Interactive Groq AI Coach (add/complete/delete habits, log Namaz & NoFap, manage tasks, themes, reminders & limits). Zero data loss."
+  "versionCode": 9,
+  "versionName": "2.5.1",
+  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.5.1.apk",
+  "notes": "Fixed Groq model compatibility with default llama-3.1-8b-instant, live auto model discovery & fallback, and tap-to-switch model picker in Kora Coach. Zero data loss."
 }
