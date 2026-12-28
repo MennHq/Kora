@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "2.5.1",
-  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.5.1.apk",
-  "notes": "Fixed Groq model compatibility with default llama-3.1-8b-instant, live auto model discovery & fallback, and tap-to-switch model picker in Kora Coach. Zero data loss."
+  "versionCode": 10,
+  "versionName": "2.5.2",
+  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.5.2.apk",
+  "notes": "Auto background OTA download (even before install permission), live progress bar, auto-prompt installer, and 1-tap Install banner on Today. Zero data loss."
 }
