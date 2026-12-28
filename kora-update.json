@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.6.0",
-  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.6.0.apk",
-  "notes": "Pattern lock password, Kora's own in-app Camera Face Recognition (with Name enrollment), and personalized Hey <Name> lock screen. Zero data loss."
+  "versionCode": 12,
+  "versionName": "2.7.0",
+  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.7.0.apk",
+  "notes": "Fixed OTA auto-cleanup (deletes old APKs & never re-prompts installed versions), fixed Today banner spacing & live progress, added full Markdown rendering + Copy to AI Coach, Pinned Notes Archive, and Update Storage Cache cleaner. Zero data loss."
 }
