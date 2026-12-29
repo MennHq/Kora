@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.7.0",
-  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.7.0.apk",
-  "notes": "Fixed OTA auto-cleanup (deletes old APKs & never re-prompts installed versions), fixed Today banner spacing & live progress, added full Markdown rendering + Copy to AI Coach, Pinned Notes Archive, and Update Storage Cache cleaner. Zero data loss."
+  "versionCode": 13,
+  "versionName": "2.8.0",
+  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.8.0.apk",
+  "notes": "Added liquid-glass Date Switcher on Habits and Namaz to view and edit yesterday or any previous day's logs after midnight (with calendar picker and quick Jump to Today). Zero data loss."
 }
