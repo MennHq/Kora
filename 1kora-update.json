@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.9.0",
-  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.9.0.apk",
-  "notes": "Date Switcher now on No Fap, Namaz & Habits; added Qadah and Unsure short Namaz log inputs; upgraded 100% non-AI Kora Face Recognition to 256-dim descriptor (intensity + Sobel + dx + LBP) with up to 20 photos, incremental Add mode, and Auto x5 burst capture. Zero data loss."
+  "versionCode": 15,
+  "versionName": "2.9.1",
+  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.9.1.apk",
+  "notes": "Fixed Namaz summary bug where Qadah and Unsure were counted as Missed. Both now properly count as prayed. Also added QADAH|UNSURE to AI Coach. Zero data loss."
 }
