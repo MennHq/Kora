@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.8.0",
-  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.8.0.apk",
-  "notes": "Added liquid-glass Date Switcher on Habits and Namaz to view and edit yesterday or any previous day's logs after midnight (with calendar picker and quick Jump to Today). Zero data loss."
+  "versionCode": 14,
+  "versionName": "2.9.0",
+  "apkUrl": "https://raw.githubusercontent.com/MennHq/Kora/main/Kora-2.9.0.apk",
+  "notes": "Date Switcher now on No Fap, Namaz & Habits; added Qadah and Unsure short Namaz log inputs; upgraded 100% non-AI Kora Face Recognition to 256-dim descriptor (intensity + Sobel + dx + LBP) with up to 20 photos, incremental Add mode, and Auto x5 burst capture. Zero data loss."
 }
